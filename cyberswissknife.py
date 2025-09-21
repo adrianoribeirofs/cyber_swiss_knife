@@ -1,28 +1,4 @@
 #!/usr/bin/env python3
-"""
-CyberSwissKnife - Canivete Suíço para Cybersecurity
-==================================================
-Script Python completo para tarefas comuns de cybersecurity.
-
-Autor: Claude
-Versão: 1.0.0
-Python: 3.8+
-
-Funcionalidades:
-- Conversão de dados (Base64, Hex, URL, ROT13, Hash)
-- Ferramentas de rede (subnet calculator, port scanner)
-- Criptografia básica (César, XOR, gerador de senhas)
-- Utilitários (extração de strings, análise de entropy, parser de logs)
-
-Uso:
-    python cyber_swiss_knife.py <módulo> <operação> [argumentos]
-    
-Exemplos:
-    python cyber_swiss_knife.py conversion base64 encode "Hello World"
-    python cyber_swiss_knife.py network subnet 192.168.1.0/24
-    python cyber_swiss_knife.py crypto caesar encrypt "secret" 13
-    python cyber_swiss_knife.py utils strings arquivo.bin
-"""
 
 import argparse
 import base64
